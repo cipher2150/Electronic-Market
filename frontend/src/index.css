@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #aa3bff;
+  --color-background: #ffffff;
+  --color-surface: #f4f3ec;
+  --color-text: #08060d;
+  --color-text-muted: #6b6375;
+}
+
+@media (prefers-color-scheme: dark) {
+  @theme {
+    --color-background: #16171d;
+    --color-surface: #1f2028;
+    --color-text: #f3f4f6;
+    --color-text-muted: #9ca3af;
+  }
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+* {
+  box-sizing: border-box;
+}
